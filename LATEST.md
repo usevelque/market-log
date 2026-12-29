@@ -1,11 +1,11 @@
 # Latest snapshot
 
-Taken 2026-12-28T01:51:29.000Z from Solana devnet. Nasdaq is closed.
+Taken 2026-12-29T05:22:45.000Z from Solana devnet. Nasdaq is closed.
 
 | Token | Session | Reference | Ref age | Last price | Best bid | Best ask | Window | Orders waiting |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| tNVDAx | dark | 164.93 | 3920470s | 229.70 | 164.67 | 165.35 | #11871 | 0 |
-| tTSLAx | dark | 391.82 | 3920466s | n/a | 390.95 | 392.53 | #11542 | 0 |
-| tAAPLx | dark | 358.46 | 3920474s | n/a | 357.71 | 359.15 | #11698 | 0 |
+| tNVDAx | dark | 164.93 | 4019546s | 229.70 | 164.67 | 165.35 | #11871 | 0 |
+| tTSLAx | dark | 391.82 | 4019542s | n/a | 390.95 | 392.53 | #11542 | 0 |
+| tAAPLx | dark | 358.46 | 4019550s | n/a | 357.71 | 359.15 | #11698 | 0 |
 
 Auctions stored on chain and replayed in this run: 2, mismatches: 0.
